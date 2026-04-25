@@ -1,0 +1,24 @@
+<link rel="stylesheet" type="text/css" href="IsGhostGirl_xatframe.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+<div class="aesthetic-container">
+    <header class="user-header">
+        <span>⁺‧₊˚ ཐི⋆♱⋆ཋྀ ˚₊‧⁺</span>
+    </header>
+
+    <div class="main-layout">
+        <div class="image-frame">
+            <img src="https://xatimg.com/image/Usv07JnkKE52.jpg">
+        </div>
+
+        <div class="profile-circle">
+            <img src="https://xatimg.com/image/Rn8DUguVuhDr.jpg">
+        </div>
+
+        <div class="text-info">
+            &mathfrak;r&mathfrak;e&mathfrak;a&mathfrak;l &mathfrak;g&mathfrak;o&mathfrak;t&mathfrak;h&mathfrak;s &mathfrak;h&mathfrak;a&mathfrak;t&mathfrak;e &mathfrak;i&mathfrak;c&mathfrak;e
+        </div>
+
+        <img src="https://xatimg.com/image/8v9bP9uusD1d.jpg" class="flower-overlay">
+    </div>
+</div>
